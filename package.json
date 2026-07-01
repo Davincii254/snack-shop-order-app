@@ -1,0 +1,22 @@
+{
+  "name": "snack-shop-order-app",
+  "version": "1.0.0",
+  "description": "A beginner-friendly interactive terminal snack shop app with Jest-tested functions.",
+  "main": "src/cli.js",
+  "scripts": {
+    "test": "jest",
+    "start": "npm test && node src/cli.js"
+  },
+  "keywords": [
+    "javascript",
+    "node",
+    "jest",
+    "beginner",
+    "terminal"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^30.0.0"
+  }
+}
